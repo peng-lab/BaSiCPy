@@ -11,31 +11,20 @@
   "commitConvention": "gitmoji",
   "contributors": [
     {
-      "login": "Nicholas-Schaub",
-      "name": "Nicholas-Schaub",
-      "avatar_url": "https://avatars.githubusercontent.com/u/15925882?v=4",
-      "profile": "https://github.com/Nicholas-Schaub",
+      "login": "yuliu96",
+      "name": "Yu Liu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/70626217?v=4",
+      "profile": "https://github.com/yuliu96",
       "contributions": [
-        "projectManagement",
-        "review",
-        "infra",
-        "test",
+        "research",
         "code",
-        "ideas"
-      ]
-    },
-    {
-      "login": "tdmorello",
-      "name": "Tim Morello",
-      "avatar_url": "https://avatars.githubusercontent.com/u/34800427?v=4",
-      "profile": "https://github.com/tdmorello",
-      "contributions": [
-        "code",
-        "doc",
-        "review",
-        "test",
         "ideas",
-        "infra"
+        "review",
+        "test",
+        "question",
+        "infra",
+        "doc",
+        "userTesting"
       ]
     },
     {
@@ -67,13 +56,31 @@
       ]
     },
     {
-      "login": "YuLiu-web",
-      "name": "YuLiu-web",
-      "avatar_url": "https://avatars.githubusercontent.com/u/70626217?v=4",
-      "profile": "https://github.com/YuLiu-web",
+      "login": "tdmorello",
+      "name": "Tim Morello",
+      "avatar_url": "https://avatars.githubusercontent.com/u/34800427?v=4",
+      "profile": "https://github.com/tdmorello",
       "contributions": [
+        "code",
         "doc",
-        "userTesting"
+        "review",
+        "test",
+        "ideas",
+        "infra"
+      ]
+    },
+    {
+      "login": "Nicholas-Schaub",
+      "name": "Nicholas Schaub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15925882?v=4",
+      "profile": "https://github.com/Nicholas-Schaub",
+      "contributions": [
+        "projectManagement",
+        "review",
+        "infra",
+        "test",
+        "code",
+        "ideas"
       ]
     }
   ],
