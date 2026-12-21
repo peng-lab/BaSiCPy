@@ -23,14 +23,20 @@ time-lapse microscopy data and thus improve continuous single-cell quantificatio
     :alt: BaSiCPy title figure
     :width: 900px
     :align: center
-    :target: https://www.nature.com/articles/ncomms14836
+    :target: https://www.biorxiv.org/content/10.64898/2026.04.28.721386v2
 
 
 Manuscript
 ----------
 
-Please the original `paper <https://www.nature.com/articles/ncomms14836>`_ in *Nature
-Communications* to learn more.
+To learn more about BaSiCPy, please read our `preprint on bioRxiv
+<https://www.biorxiv.org/content/10.64898/2026.04.28.721386v2>`_. If you use BaSiCPy in
+your research, please cite this bioRxiv preprint rather than the original BaSiC paper in
+*Nature Communications*:
+
+    Liu, Y. *et al.* BaSiCPy: Scalable and Robust Shading Correction for Optical
+    Microscopy Images. *bioRxiv* (2026). doi: `10.64898/2026.04.28.721386
+    <https://www.biorxiv.org/content/10.64898/2026.04.28.721386v2>`_
 
 
 Contributing to BaSiCPy
@@ -53,13 +59,6 @@ Please check our :doc:`code of conduct <codeofconduct>` before you contribute.
    contributing
    codeofconduct
 
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`modindex`
-* :ref:`search`
 
 .. |Docs| image:: https://img.shields.io/readthedocs/basicpy
     :target: https://basicpy.readthedocs.io/en/latest/
