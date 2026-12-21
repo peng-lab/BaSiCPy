@@ -7,7 +7,7 @@ from pydantic import ValidationError
 from skimage.filters import threshold_otsu
 from skimage.transform import resize
 import torch
-from basicpy import BaSiC, datasets, metrics
+from basicpy import BaSiC, metrics
 
 # allowed max error for the synthetic test data prediction
 SYNTHETIC_TEST_DATA_MAX_ERROR = 0.35
@@ -174,7 +174,7 @@ def test_basic_save_model(tmp_path_factory, basic_object):
     assert (model_dir2 / "profiles.npz").exists()
 
 
-def test_basic_save_load_model(tmp_path_factory, basic_object):
+def test_basic_save_load_model(tmp_path_factory, basic_object, synthesized_test_data):
     tmp_path = Path(tmp_path_factory.mktemp("data"))
     model_dir = tmp_path / "test_model"
     flatfield = basic_object.flatfield.copy()
@@ -188,7 +188,8 @@ def test_basic_save_load_model(tmp_path_factory, basic_object):
     assert np.allclose(basic2.darkfield, darkfield)
     assert basic_object.model_dump() == basic2.model_dump()
 
-    images = datasets.wsi_brain()
+    # the saved object can still be fitted; synthetic data avoids a download
+    _, images, _ = synthesized_test_data
     basic_object.fit(images)
 
 
